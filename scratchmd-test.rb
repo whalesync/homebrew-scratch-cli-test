@@ -7,6 +7,8 @@ class ScratchmdTest < Formula
   homepage "https://github.com/whalesync/scratch-cli"
   version "0.3.46-test"
 
+  disable! date: "2026-12-11", because: "is no longer distributed"
+
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/whalesync/scratch-cli/releases/download/v0.3.46-test/scratchmd-test_darwin_amd64.tar.gz"
